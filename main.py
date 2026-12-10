@@ -22,7 +22,7 @@ Concentrate (10.0 mL total)
 Method
 1. Base first: stir ambroxan and vanilla together.
 2. Add heart: lavender, Sichuan pepper, star anise.
-3. Add the top last: bergamot. Cap and swirl.
+3. Add the top last: bergamot. Cap and swirl gently.
 4. Macerate 48 hours, cool and dark.
 5. Dilute: 10 mL concentrate + 55 mL perfumer's alcohol for about 65 mL at about 15% (eau de toilette).
 6. Rest 2 weeks, cool and dark. Chill and filter if cloudy, then bottle.
