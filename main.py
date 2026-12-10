@@ -1,51 +1,31 @@
-#!/usr/bin/env python3
-"""Sauvage at Home: One DIY Recipe.
+"""Write the Sauvage at Home DIY recipe to entry.txt.
 
-Writes a single original inspired-by DIY fragrance recipe to entry.txt.
-Fully deterministic: no dates, randomness, clock, or network access.
+Standard library only. Fully deterministic: no network, no randomness,
+no clock. The entry text is a fixed string; main() only writes it out.
 """
 
 import os
-from pathlib import Path
 
 ENTRY = """Sauvage at Home: One DIY Inspired-By Recipe
 
-Concentrate (10.0 mL total)
-- Calabrian bergamot oil: 3.0 mL
-- Lavender oil: 1.5 mL
-- Sichuan pepper oil: 0.5 mL
-- Star anise oil: 0.4 mL
-- Ambroxan 10% dilution: 2.0 mL
-- Vanilla absolute: 1.6 mL
-- Perfumer's alcohol (carrier): 1.0 mL
+10.0 mL concentrate. Top: Calabrian bergamot 2.5 mL. Heart: lavender 1.5 mL, Sichuan pepper 0.5 mL, nutmeg 0.3 mL, star anise 0.4 mL. Base: 10% ambroxan 2.5 mL, vanilla absolute 1.3 mL. Carrier: perfumer's alcohol 1.0 mL.
 
-Method
-1. Base first: stir ambroxan and vanilla together.
-2. Add heart: lavender, Sichuan pepper, star anise.
-3. Add the top last: bergamot. Cap and swirl gently.
-4. Macerate 48 hours, cool and dark.
-5. Dilute: 10 mL concentrate + 55 mL perfumer's alcohol for about 65 mL at about 15% (eau de toilette).
-6. Rest 2 weeks, cool and dark. Chill and filter if cloudy, then bottle.
+Method: mix base first, ambroxan plus vanilla; rest 10 minutes. Add heart oils, bergamot last. Cap and swirl gently. Macerate 48 hours, cool, dark. Day 2: add 0.2 mL bergamot only if top is flat. Dilute 10 mL concentrate with 57 mL perfumer's alcohol: about 67 mL at 15% (eau de toilette). Rest 2 weeks, cool, dark. Chill, filter if cloudy, bottle.
 
-Safety
-- Patch test first: a diluted drop on the inner arm, wait 24 hours.
-- Alcohol is flammable: keep away from flame, mix with ventilation.
-- Bergamot is phototoxic: avoid sun on sprayed skin for 12 hours.
-- Store cool and dark, away from children; not on broken skin.
-"""
+Wear: 2-3 sprays on pulse points, lasts 4-6 hours.
+
+Safety: patch test first, a drop of diluted blend on the inner arm, wait 24 hours. Bergamot is phototoxic: no sun on sprayed skin 12 hours. Alcohol is flammable: no flame, mix in fresh air. Store cool, dark, away from children. Not on broken skin. Use perfumer's alcohol, high-proof ethanol, never rubbing alcohol."""
 
 
-def main() -> None:
-    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    out_dir.mkdir(parents=True, exist_ok=True)
-    resolved = out_dir.resolve()
-    if resolved != Path("/output"):
-        try:
-            os.chmod(out_dir, 0o755)
-        except OSError:
-            pass
-    out_path = out_dir / "entry.txt"
-    out_path.write_text(ENTRY, encoding="utf-8")
+def main():
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+    created = not os.path.isdir(out_dir)
+    os.makedirs(out_dir, mode=0o755, exist_ok=True)
+    if created:
+        os.chmod(out_dir, 0o755)
+    out_path = os.path.join(out_dir, "entry.txt")
+    with open(out_path, "w", encoding="utf-8", newline="") as f:
+        f.write(ENTRY)
     os.chmod(out_path, 0o644)
 
 
