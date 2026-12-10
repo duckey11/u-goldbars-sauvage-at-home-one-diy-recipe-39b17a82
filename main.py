@@ -10,7 +10,7 @@ ENTRY = """Sauvage at Home: One DIY Inspired-By Recipe
 
 10.0 mL concentrate. Top: Calabrian bergamot 2.5 mL. Heart: lavender 1.5 mL, Sichuan pepper 0.5 mL, nutmeg 0.3 mL, star anise 0.4 mL. Base: 10% ambroxan 2.5 mL, vanilla absolute 1.3 mL. Carrier: perfumer's alcohol 1.0 mL.
 
-Method: mix base first, ambroxan plus vanilla; rest 10 minutes. Add heart oils, bergamot last. Cap and swirl gently. Macerate 48 hours, cool, dark. Day 2: add 0.2 mL bergamot only if top is flat. Dilute 10 mL concentrate with 57 mL perfumer's alcohol: about 67 mL at 15% (eau de toilette). Rest 2 weeks, cool, dark. Chill, filter if cloudy, bottle.
+Method: mix base first, ambroxan plus vanilla; rest 10 minutes. Add heart oils, bergamot last. Cap and swirl gently for 30 seconds. Macerate 48 hours, cool, dark. Day 2: add 0.2 mL bergamot only if top is flat. Dilute 10 mL concentrate with 57 mL perfumer's alcohol: about 67 mL at 15% (eau de toilette). Rest 2 weeks, cool, dark. Chill, filter if cloudy, bottle.
 
 Wear: 2-3 sprays on pulse points, lasts 4-6 hours.
 
